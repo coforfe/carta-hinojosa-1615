@@ -1,0 +1,23 @@
+palabras en cifra: 569
+enteras: 526 (0.924)
+signos con valor: 1310; con el valor de 1610 tal cual: 1238 (0.945)
+huecos por signo:
+  14?: ts[..]
+  21*: abtidentes
+  30?: prop·[..]
+  32*: ratardar
+  43*: entenzes
+  68*: repreesntado
+  80*: affrescida
+  87~: infanteria
+  88~: inconveniente, inconveniente
+  Zol: reina
+  [..]: prop·[..], [..]plico, ts[..], [..]s, pudiera[..], ·[..], al[..], repara·[..], pro[..]tud, es·[..], ·[..], jnfe[..], [..]sa, [..]derado, [..], [..]eden, re[..]to, ·[..], ·[..], [..], sin[..], [..], polbo·[..], ·[..], [..]tana, po[..]
+  ba*: nanifiesto
+  fe: el
+  fir*: aque
+  gol: condes
+  he: ·
+  le?: primero
+  pe?: yal
+  po?: mayor
