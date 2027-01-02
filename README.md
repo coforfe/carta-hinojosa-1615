@@ -6,7 +6,7 @@ Biblioteca Nacional de España, **Mss/1031, ff. 63r-65r** ([viewer, images 65 to
 
 **In short.** Spain is at war with the Duke of Savoy. The Marquis of la Hinojosa, governor of Milan, has to enter Piedmont from Lombardy while the Marquis of Santa Cruz arrives by sea with the men from Naples. But Santa Cruz does not arrive. Hinojosa explains to the ambassador in Genoa that everything is ready on his side: hay and oats beside the Po and the Ticino, powder and match on the way to the coast, and troops waiting in the Langhe. What worries him is that Madrid may blame him for the delay.
 
-**The key was already known.** It is the one Vivas used in 1610, rebuilt by Brice Dudout in [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/vivas1610). Here it reads a letter that had no decipherment, gains fifteen values, has one corrected, and turns out to have signs that stand for nothing. Of the 569 words in cipher, **526 (92.4%)** read whole.
+**The key was already known.** It is the one Vivas used in 1610, rebuilt by Brice Dudout in [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/vivas1610). Here it reads a letter that had no decipherment, gains fifteen values, has one corrected, and turns out to have signs that stand for nothing. Of the 569 words in cipher, **525 (92.3%)** read whole.
 
 ## Translation
 
@@ -33,7 +33,7 @@ In other words, the Duke of Savoy had intercepted an enciphered packet meant for
 - **Verified: the 1610 table is the one used in this letter.** With that table as it stands, 94.5% of the signs that have a value (1,238 of 1,310) can be read, and the result is continuous Spanish.
 - **Verified: the new values.** Two other letters in the volume, from March 1615, use the same cipher and have a decipherment of the time beside them. The fifteen added values can be seen there, and so can the corrected one, 22: the 1610 table had it as *s*, seen only once, and it is *c* ([comparison](transcripcion/cotejo_con_descifrados.md)).
 - **Verified: some signs stand for nothing.** They are the underlined ones and those with a large stroke above. The 1610 table did not say so.
-- **Verified: the count.** Of 569 words, 526 are whole. Of the other 43, twenty-six are partly hidden by the binding, which may also hide a few whole words; the rest have a doubtful sign, a slip by the cipher clerk, or a value supported only by the sentence. None of those is counted.
+- **Verified: the count.** Of 569 words, 525 are whole (526 in the first count: “mejorarán” comes out as “mejorran” with the table of 1610, as Dan Bourdeau saw). Of the other 44, twenty-six are partly hidden by the binding, which may also hide a few whole words; the rest have a doubtful sign, a slip by the cipher clerk, or a value supported only by the sentence. None of those is counted.
 - **Inferred:** “count”, “infantry”, “queen” and “difficulty” (*inconveniente*). They are code words that occur once or twice. The two with a hook also fit the alphabetical order of their list, between 81 *invención* and 89 *Italia*.
 - **Inferred: the date.** What can be seen is “Milán, a 8 d[…]”. It answers a letter of the 2nd and is bound between others of 25 February and 9 March 1615.
 - **Inferred:** “the lord” of Menton and Roquebrune is the lord of Monaco, and “the queen” is the queen of France.
